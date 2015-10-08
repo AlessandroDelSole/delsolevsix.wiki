@@ -1,0 +1,1 @@
+You are invoking the SnippetInfo.GetSnippetDescription method passing a file name whose extension is not .snippet, neither .vbsnippet, nor .cssnippet etc.
