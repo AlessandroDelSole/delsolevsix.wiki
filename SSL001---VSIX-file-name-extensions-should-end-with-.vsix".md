@@ -1,0 +1,1 @@
+You are invoking the VsixPackage.Build method passing a file name whose extension is not .Vsix. Providing an invalid extension will result in a formally correct package, but users won't be able to double-click it to start the installation. 
